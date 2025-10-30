@@ -1,0 +1,112 @@
+html{
+    
+    color:rgb(255, 0, 98);
+    font-weight: bold;
+    font-family: "Papyrus";
+    margin:auto;
+    
+}
+
+h2{
+   text-align: center;
+  
+}
+
+h1{
+   text-align: center;
+   border-radius: 25px;
+  background-color: #ffc2e4;
+  padding: 10px;
+  width: 200px;
+  height: 40px;
+  display:inline;
+   
+}
+*{
+   margin:0px;
+   padding:0px;
+   font-family: "Papyrus";
+
+}
+
+body {
+  background-image: url("https://i.pinimg.com/1200x/65/5b/36/655b36267551df40f1d2bfe996805ac1.jpg");
+  height: 100vh;
+  background-size: cover;
+  background-position:center;
+}
+
+
+ul {
+  float: right;
+  list-style-type: none;
+  margin-top: 30px;
+  min-height: 40px;
+  margin-right:40px;
+  background-color: #ffc2e4;
+  font: size 16px;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  transition: 0.5 ease;
+}
+
+ul li a:hover {
+  background-color: #fcb3db;
+}
+
+ul li.active a{
+  background-color: #fcb3db;
+}
+
+.main{
+  max-width: 1200px;
+  margin: auto;
+}
+
+.nav{
+  margin-top:-80px;
+  height:50px;
+  margin-left:300px;
+  
+}
+
+
+h3{
+  text-align: center;
+  font-style: bold;
+  font-size: 26px;
+    font-style: normal;
+
+}
+
+.title {
+   
+    background-color: rgba(152, 166, 245, 0.63);
+    height: 333px;
+    border: 5px solid rgb(255, 0, 179);
+    width:1000px;
+    margin:auto;
+    margin-top:300px;
+    border-radius: 25px;
+}
+
+p{
+text-align: center;
+  font-size: 20px;
+}
+
+.rubik-bubbles-regular {
+  font-family: "Rubik Bubbles", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
